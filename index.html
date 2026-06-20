@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="indigo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Carter | Student Portfolio</title>
+    <meta name="description" content="Portfolio of Alex Carter, a Computer Science Student & Frontend Developer specializing in clean code and user-centered interactive designs.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glowing Background Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Floating Navigation Bar -->
+    <header>
+        <nav class="container nav-bar">
+            <a href="#hero" class="logo" id="nav-logo">
+                AlexCarter<span class="logo-dot"></span>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <!-- Theme Control Gear Icon -->
+                <button class="nav-btn" id="customizer-open-btn" aria-label="Open theme customizer">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+                    </svg>
+                </button>
+                <!-- Mobile Navigation Toggle -->
+                <button class="nav-btn menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-tagline">
+                    <span class="hero-tagline-pulse"></span>
+                    Available for Internships
+                </div>
+                <h1>Crafting Sleek,<br>Interactive Experiences<br>As a <span class="typing-text"></span></h1>
+                <p class="hero-desc">
+                    I am a senior Computer Science student passionate about building highly functional, performant, and beautiful digital products that live on the web.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <!-- Glowing effect around card -->
+                <div class="profile-card-wrapper">
+                    <div class="profile-card-bg"></div>
+                    <div class="profile-card">
+                        <div class="profile-image-container">
+                            <img src="assets/profile.png" alt="Alex Carter Portrait">
+                        </div>
+                        <div class="profile-info">
+                            <h3>Alex Carter</h3>
+                            <p>Computer Science @ Tech Uni</p>
+                        </div>
+                        <div class="profile-socials">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.79 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            </a>
+                            <a href="mailto:alex.carter@example.com" aria-label="Email">
+                                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Info Widgets -->
+                <div class="floating-widget fw-1">
+                    <div class="fw-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 15.5C8.67 18.5 5.2 16.5 4 14.5c.08-.07.16-.14.25-.2 1.34 1.63 4.54 3.2 7.75 3.2 3.21 0 6.41-1.57 7.75-3.2.09.06.17.13.25.2-1.2 2-4.67 4-8 4z"/></svg>
+                    </div>
+                    <div>
+                        <div style="font-weight:700;">GPA 3.95</div>
+                        <div style="font-size:0.75rem;color:var(--text-muted);">Dean's List</div>
+                    </div>
+                </div>
+
+                <div class="floating-widget fw-2">
+                    <div class="fw-icon">
+                        <svg viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+                    </div>
+                    <div>
+                        <div style="font-weight:700;">12+ Projects</div>
+                        <div style="font-size:0.75rem;color:var(--text-muted);">Created & Deployed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me & Education/Experience Timeline Section -->
+    <section id="about" class="container reveal">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <p>A closer look at my academic journey, leadership, and background milestones.</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>My Story</h3>
+                <p>
+                    I am a passionate software engineer currently pursuing my Bachelor's degree in Computer Science. My path is driven by a deep curiosity about how things work, which naturally led me to system architecture and interactive web designs.
+                </p>
+                <p>
+                    I thrive in collaborative environments and love turning complex logic puzzles into elegant, fast, and accessible user experiences. Outside of class, I lead the campus Web Dev club and participate in regional hackathons.
+                </p>
+
+                <!-- Stats Cards -->
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-num">3+</div>
+                        <div class="stat-label">Years Coding</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">3</div>
+                        <div class="stat-label">Hackathon Wins</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">2</div>
+                        <div class="stat-label">Internships</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vertical Timeline -->
+            <div>
+                <h3 class="timeline-title">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    Timeline & History
+                </h3>
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <div class="timeline-role">Software Engineering Intern</div>
+                                    <div class="timeline-place">Apex Software Corp</div>
+                                </div>
+                                <span class="timeline-date">Summer 2025</span>
+                            </div>
+                            <div class="timeline-desc">
+                                Collaborated on a modern enterprise web portal using React and TypeScript. Improved core load performance by 35% through bundle optimization and API lazy loading. Participated in daily agile stand-ups and code reviews.
+                            </div>
+                            <div class="timeline-toggle-indicator">
+                                <span>Details</span>
+                                <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <div class="timeline-role">B.S. in Computer Science</div>
+                                    <div class="timeline-place">State Technology University</div>
+                                </div>
+                                <span class="timeline-date">2022 - Present</span>
+                            </div>
+                            <div class="timeline-desc">
+                                Specializing in Software Systems and User Experience Design. Core coursework includes: Advanced Data Structures, Web Engineering, Database Design, and Human-Computer Interaction. GPA: 3.95/4.0.
+                            </div>
+                            <div class="timeline-toggle-indicator">
+                                <span>Details</span>
+                                <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <div class="timeline-role">Undergraduate Researcher</div>
+                                    <div class="timeline-place">Tech Uni AI & IoT Lab</div>
+                                </div>
+                                <span class="timeline-date">Fall 2024</span>
+                            </div>
+                            <div class="timeline-desc">
+                                Assisted in modeling local agriculture yield predictions using low-power IoT telemetry sensors. Designed responsive analytics panels for researchers to view dataset maps and forecasts.
+                            </div>
+                            <div class="timeline-toggle-indicator">
+                                <span>Details</span>
+                                <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="container">
+        <div class="section-header">
+            <h2>Skills & Expertise</h2>
+            <p>My technical stack categorized by domain. Scroll to see them load.</p>
+        </div>
+
+        <div class="skills-grid">
+            <!-- Skills Category 1 -->
+            <div class="skills-category">
+                <h3>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                    Languages & Frontend
+                </h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">JavaScript & TypeScript</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" data-percent="90"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">React & Next.js</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" data-percent="85"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML5 & CSS3 / Styling</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" data-percent="95"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">TailwindCSS & UI Frameworks</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" data-percent="80"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Category 2 -->
+            <div class="skills-category">
+                <h3>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+                    Backend & DevOps
+                </h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Node.js & Express</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" data-percent="85"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Python & Flask / FastAPI</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" data-percent="80"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">SQL (PostgreSQL) & MongoDB</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" data-percent="75"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Git & Docker Containers</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar-fill" data-percent="85"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Portfolio Showcase Section -->
+    <section id="projects" class="container reveal">
+        <div class="section-header">
+            <h2>Projects Portfolio</h2>
+            <p>Explore some of the applications and solutions I have built recently.</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="projects-filter-bar">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="dev">Development</button>
+            <button class="filter-btn" data-filter="ai">AI / Research</button>
+            <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="projects-grid">
+            <!-- Project Card 1 -->
+            <div class="project-card" data-category="dev" data-project-id="project-1">
+                <div class="project-image-box">
+                    <img src="assets/project1.png" alt="Smart Farm IoT Dashboard Mockup">
+                    <span class="project-overlay-tag">IoT / Development</span>
+                </div>
+                <div class="project-details">
+                    <h3>Smart Farm IoT Dashboard</h3>
+                    <p>Real-time analytics and remote automated irrigation controls for greenhouse research telemetry.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">React</span>
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">MQTT</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <span>View Details</span>
+                        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card" data-category="ai" data-project-id="project-2">
+                <div class="project-image-box">
+                    <img src="assets/project2.png" alt="AI Study Planner Mockup">
+                    <span class="project-overlay-tag">AI / Research</span>
+                </div>
+                <div class="project-details">
+                    <h3>AI-Powered Study Planner</h3>
+                    <p>Intelligent schedules generator and study path optimization using syllabus PDF file uploads.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">FastAPI</span>
+                        <span class="project-tag">OpenAI</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <span>View Details</span>
+                        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card" data-category="mobile" data-project-id="project-3">
+                <div class="project-image-box">
+                    <img src="assets/project3.png" alt="EcoSphere Carbon Tracker Mockup">
+                    <span class="project-overlay-tag">Mobile / Sustainability</span>
+                </div>
+                <div class="project-details">
+                    <h3>EcoSphere Carbon Tracker</h3>
+                    <p>Gamified carbon footprint tracking app allowing grocery receipts scanning and challenges.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">React Native</span>
+                        <span class="project-tag">Firebase</span>
+                        <span class="project-tag">Expo</span>
+                    </div>
+                    <div class="project-card-footer">
+                        <span>View Details</span>
+                        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Simulation Form Section -->
+    <section id="contact" class="container reveal">
+        <div class="section-header">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out for internship opportunities, collaborations, or just to say hi!</p>
+        </div>
+
+        <div class="contact-grid">
+            <!-- Contact Cards info -->
+            <div class="contact-info-cards">
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    </div>
+                    <div class="contact-card-text">
+                        <h4>Email Me Directly</h4>
+                        <p>alex.carter@example.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    </div>
+                    <div class="contact-card-text">
+                        <h4>Location</h4>
+                        <p>Seattle, WA, United States</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                    </div>
+                    <div class="contact-card-text">
+                        <h4>GitHub Profile</h4>
+                        <p>github.com/alex-carter-dev</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Wrapper -->
+            <div class="contact-form-wrapper">
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="form-name">Full Name</label>
+                        <input type="text" id="form-name" class="form-control" placeholder="John Doe">
+                        <span class="error-message">Name cannot be empty.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-email">Email Address</label>
+                        <input type="email" id="form-email" class="form-control" placeholder="john@example.com">
+                        <span class="error-message">Please enter a valid email address.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-message">Message</label>
+                        <textarea id="form-message" class="form-control" placeholder="Tell me about your project..."></textarea>
+                        <span class="error-message">Message must be at least 10 characters long.</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Theme Customizer Sliding Drawer -->
+    <div class="customizer-drawer" id="customizer-drawer">
+        <div class="customizer-header">
+            <h3>Theme Settings</h3>
+            <button class="customizer-close-btn" id="customizer-close-btn" aria-label="Close customizer">
+                <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+            </button>
+        </div>
+
+        <!-- Accent Colors Section -->
+        <div class="customizer-section">
+            <h4>Accent Palette</h4>
+            <div class="color-swatches">
+                <div class="color-swatch swatch-indigo" data-accent-name="indigo" title="Indigo Accent"></div>
+                <div class="color-swatch swatch-emerald" data-accent-name="emerald" title="Emerald Accent"></div>
+                <div class="color-swatch swatch-rose" data-accent-name="rose" title="Rose Accent"></div>
+                <div class="color-swatch swatch-amber" data-accent-name="amber" title="Amber Accent"></div>
+                <div class="color-swatch swatch-cyan" data-accent-name="cyan" title="Cyan Accent"></div>
+            </div>
+        </div>
+
+        <!-- Light/Dark Section -->
+        <div class="customizer-section">
+            <h4>Color Theme</h4>
+            <div class="theme-toggle-option">
+                <span>Light Mode</span>
+                <label class="switch-control">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Theme Cog Button on Bottom-Left -->
+    <div class="customizer-toggle-btn" id="customizer-open-btn-float" style="display:none;" aria-label="Toggle Customizer settings">
+        <svg viewBox="0 0 24 24">
+            <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32.59.22 2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+        </svg>
+    </div>
+
+    <!-- Project Showcase Details Modal Overlay -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Project Modal">
+                <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+            </button>
+            <div class="modal-hero-img">
+                <img id="modal-img" src="" alt="Project Mockup Hero">
+            </div>
+            <div class="modal-body">
+                <div class="modal-header-info">
+                    <div>
+                        <h3 class="modal-title" id="modal-title">Project Name</h3>
+                        <span class="modal-type" id="modal-type">Project Type</span>
+                    </div>
+                </div>
+                
+                <div class="modal-tags" id="modal-tags">
+                    <!-- Loaded dynamically -->
+                </div>
+
+                <p class="modal-text" id="modal-desc">
+                    Project descriptive text goes here...
+                </p>
+
+                <div class="modal-meta-grid">
+                    <div class="modal-meta-item">
+                        <h5>Role</h5>
+                        <p id="modal-role">Lead Developer</p>
+                    </div>
+                    <div class="modal-meta-item">
+                        <h5>Duration</h5>
+                        <p id="modal-duration">3 Months</p>
+                    </div>
+                    <div class="modal-meta-item">
+                        <h5>Timeline</h5>
+                        <p id="modal-date">Fall 2025</p>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-code-link">
+                        <svg style="width:18px;height:18px;" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" fill="currentColor"/></svg>
+                        View Repository
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Active Toast notifications container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Alex Carter. All rights reserved.</p>
+            <p>Designed with premium aesthetics &amp; interactive customizer options.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Set up the floating toggle button helper to click the main nav gear
+        const openBtnFloat = document.getElementById('customizer-open-btn-float');
+        const openBtnMain = document.getElementById('customizer-open-btn');
+        if (openBtnFloat && openBtnMain) {
+            openBtnFloat.style.display = 'flex';
+            openBtnFloat.addEventListener('click', () => {
+                openBtnMain.click();
+            });
+        }
+    </script>
+</body>
+</html>
